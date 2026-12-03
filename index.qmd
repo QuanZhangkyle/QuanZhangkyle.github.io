@@ -90,6 +90,10 @@ Exposure Study (MauiWES).
 
 ::: {.pub-list}
 ::: {.pub}
+WPR Antimicrobial Resistance Collaborators (2026). The burden of bacterial antimicrobial resistance in the WHO Western Pacific Region 1990–2021: A cross-country systematic analysis with forecasts to 2050. *The Lancet Regional Health – Western Pacific*, 75, 101997. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1016/j.lanwpc.2026.101997){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
+:::
+
+::: {.pub}
 Zhang, Q., & Fu, Y. (2026). Ensuring trustworthy AI assisted guideline development for clinical practice. *npj Digital Medicine*, 9(1), 661. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1038/s41746-026-03098-z){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
 :::
 
@@ -98,12 +102,25 @@ Zhang, Q. (2026). Do Negative Social Ties Accelerate Aging in Adults, or Does Ag
 :::
 
 ::: {.pub}
-Zhang, Q. (2026). Overcoming bias in a fall prevention program in resource-limited areas. *JAMA*, 335(4), 370–371. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1001/jama.2025.21041){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
+Zhang, Q. (2026). Keep REMS focused on safety, not as a barrier to generics. *Health Affairs*, 45(4), 451. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1377/hlthaff.2025.01565){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
 :::
 
 ::: {.pub}
-Zhang, Q. (2026). Keep REMS focused on safety, not as a barrier to generics. *Health Affairs*, 45(4), 451. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1377/hlthaff.2025.01565){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
+Zhang, Q. (2026). Overcoming bias in a fall prevention program in resource-limited areas. *JAMA*, 335(4), 370–371. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1001/jama.2025.21041){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
 :::
 :::
 
 [See all publications →](publications.qmd){.more-link}
+
+## Upcoming Presentations
+
+::: {.pub-list}
+::: {.pub}
+Zhang, Q. (2027). What Super-Aged Counties Inherit: State Lines and Home Health Care in the United States. Population Association of America (PAA) 2027 Annual Meeting, session "Long-Term Care, Disability, Aging Policy, and Population Well-Being," Seattle, WA, March 31–April 3, 2027.
+:::
+
+::: {.pub}
+Zhang, Q. (2027). Falls, Missing Markets, and Catastrophic Health Spending in Aging Middle-Income Countries: Evidence from China. Population Association of America (PAA) 2027 Annual Meeting, poster session, Seattle, WA, March 31–April 3, 2027.
+:::
+:::
+
