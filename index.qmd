@@ -26,10 +26,10 @@ designs, causal machine learning, and causal mediation analysis, working mainly 
 
 I am a Senior Collaborator and peer reviewer for the Global Burden of Disease
 Study 2023 at the Institute for Health Metrics and Evaluation (IHME), University
-of Washington, where I have reviewed 13 GBD 2023 estimation manuscripts and
-am a co-author, under group authorship, of six papers for Lancet-family
-journals: one published in *The Lancet Regional Health – Western Pacific*
-(2026) and five under review. At UHERO, I support
+of Washington, where I have reviewed 20 GBD 2023 estimation manuscripts and
+am a co-author, under group authorship, of five papers for Lancet-family
+journals: two published in 2026, in *The Lancet Public Health* and *The Lancet
+Regional Health – Western Pacific*, and three under review. At UHERO, I support
 community health and program-evaluation projects in Hawaiʻi, including data
 collection and descriptive analysis for the NIH- and state-funded Maui Wildfire
 Exposure Study (MauiWES).
@@ -89,6 +89,10 @@ Exposure Study (MauiWES).
 ## Selected Publications
 
 ::: {.pub-list}
+::: {.pub}
+GBD 2023 Diet Collaborators (2026). Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990–2023: A systematic analysis for the Global Burden of Disease Study 2023. *The Lancet Public Health*. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1016/S2468-2667%2826%2900254-9){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
+:::
+
 ::: {.pub}
 WPR Antimicrobial Resistance Collaborators (2026). The burden of bacterial antimicrobial resistance in the WHO Western Pacific Region 1990–2021: A cross-country systematic analysis with forecasts to 2050. *The Lancet Regional Health – Western Pacific*, 75, 101997. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1016/j.lanwpc.2026.101997){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
 :::
