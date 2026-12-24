@@ -90,6 +90,10 @@ Exposure Study (MauiWES).
 
 ::: {.pub-list}
 ::: {.pub}
+Zhang, Q., & Fu, Y. (accepted December 2026). Survey dementia rules versus detailed cognitive assessment: Agreement and disparities. *Alzheimer's & Dementia: Behavior & Socioeconomics of Aging*.
+:::
+
+::: {.pub}
 GBD 2023 Diet Collaborators (2026). Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990–2023: A systematic analysis for the Global Burden of Disease Study 2023. *The Lancet Public Health*. [<i class="bi bi-box-arrow-up-right"></i> DOI](https://doi.org/10.1016/S2468-2667%2826%2900254-9){.pub-link} [<i class="bi bi-mortarboard-fill"></i> Scholar](https://scholar.google.com/citations?user=lWeyFo4AAAAJ){.pub-link}
 :::
 
